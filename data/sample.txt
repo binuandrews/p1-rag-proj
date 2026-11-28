@@ -1,0 +1,25 @@
+They collect nothing. No static text element appears in Submissions, a notification email, an export or an integration.
+They are still elements. They sit in the Elements list, drag to reorder, and can be hidden with the eye icon or duplicated.
+Three of them respond to logic. With Conditional display, a notice appears only for the people it applies to.
+They are translated with the form. The wording in Heading, Caption, Text and HTML code switches with the editor’s language picker.
+\
+
+💡 Example
+A long form that needs sections ⇒ a Heading before each group of fields
+A note about delivery times ⇒ a Paragraph
+A visible break between sections ⇒ a Divider
+A banner or an embedded video ⇒ an HTML element
+
+⚠️ Limits & Notes
+Which element to use
+Element	Use it for
+Heading	A section title, with an optional line of supporting text under it.
+Paragraph	A block of formatted text: instructions, a policy note, a link to your terms.
+HTML	Custom markup and inline styling that the other three cannot produce.
+Divider	A horizontal line between groups of fields, or pure spacing with the line hidden.
+Heading, Paragraph and HTML each have Column width (33%, 50% or 100%, default 100%) and Conditional display, off by default. Heading, Paragraph and Divider each have an empty Custom HTML class box for your own styling.
+
+Next steps
+Header and footer — the title, intro and submit area of the whole form.
+Add and arrange elements — move your text blocks into position.
+Show or hide fields with conditional logic — show a notice only when it is relevant.
