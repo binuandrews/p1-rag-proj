@@ -17,6 +17,7 @@ ENV/
 build/
 dist/
 *.egg-info/
+vector_store/
 
 # Local settings
 .idea/

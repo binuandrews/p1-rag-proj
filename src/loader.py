@@ -49,6 +49,7 @@ def _supported_files(data_dir: Path) -> tuple[list[Path], list[str]]:
 
 
 def find_file_warnings(data_dir: Path = config.DATA_DIR) -> list[str]:
+
   if not data_dir.exists():
     raise FileNotFoundError(
         f"Data folder not found: {data_dir}. "
